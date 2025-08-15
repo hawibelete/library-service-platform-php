@@ -1,0 +1,179 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+* {
+    --primary-color: #ffffff;
+    --secondary-color: #3e6c6a;
+    --tertiary-color: #e5e4e0;
+    --quaternary-color: #f84e03;
+}
+
+body {
+margin: 0;
+padding: 0;
+background-color: var(--primary-color);
+font-family: 'nunito', sans-serif ;
+box-sizing: border-box;
+}
+
+.container-fluid{
+    min-height: 45vh;
+}
+
+.content{
+    margin:30px;
+    padding: 30px;
+    background-color: azure;
+    width: 60%;
+} 
+
+.sidebar-box {
+    margin-top: 0.5rem;
+    background-color: var(--secondary-color);
+    color:  var(--primary-color);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.sidebar-list li {
+    list-style: none;
+    margin-bottom: 5px;
+    display: block;
+    line-height: 20px;
+    padding: 15px;
+    text-decoration: none !important
+}
+
+.sidebar-list a {
+    color: var(--primary-color);
+}
+.sidebar-list li:hover {
+    background-color: var(--tertiary-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.table-content{
+    margin: 30px;
+    padding: 10Px;
+}
+.menuu{
+    margin: 20px;
+    margin-bottom: 0;
+    padding: 10px;
+}
+.table-header{
+    margin: 30px;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.table td{
+    font-size: 1rem;
+}
+.table th{
+    font-size: 1.125rem;
+}
+.lists {
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+}
+.card.card-custom {
+    background-color: var(--secondary-color);
+    padding: 10%, 5% !important;
+    margin: 5px !important;
+    border: 0;
+    border-radius: 10px;
+}
+.card-body h5{
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.card-body p{
+    color: #fff;
+    font-size: 0.9rem;
+    line-height: 1.5em;
+}
+
+.form{
+    margin: 5px;
+    margin-bottom: 20px;
+    padding: 5px;
+}
+
+
+.container {
+background: transparent;
+}
+
+.btn.btn-custom{
+background-color: var(--secondary-color);
+color: var(--primary-color);
+border: none;
+border-radius: 20px;
+padding: 1.1em;
+cursor: pointer;
+margin: 0 5px;
+font-size: 0.725rem;
+}
+.btn.btn-custom:hover {
+color: white;
+background-color: #f84e03;
+}
+.btn.btn-custom.btn-sm{
+background-color: var(--secondary-color);
+border-radius: 5px;
+color:  var(--primary-color);
+padding: 1em;
+font-size: 0.625rem;
+}
+.btn.btn-custom.btn-sm:hover {
+color: white;
+background-color:#f84e03;
+}
+
+.form-custom {
+background: transparent;
+color:  var(--secondary-color);
+border: 2px solid  var(--secondary-color);
+border-radius: 20px 0 0 20px;
+}
+
+
+.navbar a {
+font-size: 1rem;
+}
+
+.navbar {
+padding-left: 3rem;
+box-shadow: 1px 1px #bec4c5;
+}
+
+.nav-item {
+margin: 0 10px;
+}
+.nav-item a:hover{
+color: brown!important;
+}
+.footer{
+padding: 1.2em;
+background-color: white;
+color: var(--secondary-color);
+}
+
+.book-card {
+    border-radius: 10px;
+    text-align: center;
+    border: solid;
+    padding: 1rem 0;
+}
+
+.book-card p {
+    font-size: 1rem;
+    line-height: 1.5em;
+    margin-bottom: 10px;
+}
+.book-card h4{
+    margin-bottom: 2rem;
+    margin-top: 0;
+}

@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP  Server
+vendor
+.env
+
+# IDE  Editor settings
+.vscode
+.idea
+
+# Logs
+.log
+
+# Cache
+tmp
+cache
